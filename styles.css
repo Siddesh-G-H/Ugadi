@@ -537,54 +537,6 @@ p {
 }
 
 /* ================================================
-   TRADITIONS SECTION
-   ================================================ */
-
-.traditions {
-    padding: 100px 20px;
-    background: linear-gradient(180deg, var(--cream) 0%, #FFE8CC 100%);
-}
-
-.traditions-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 30px;
-    margin-top: 60px;
-}
-
-.tradition-item {
-    background: white;
-    padding: 35px 25px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: var(--shadow);
-    transition: all 0.3s ease;
-}
-
-.tradition-item:hover {
-    border-bottom: 5px solid var(--gold);
-    transform: translateY(-8px);
-    box-shadow: var(--shadow-hover);
-}
-
-.tradition-icon {
-    font-size: 3rem;
-    margin-bottom: 15px;
-    display: block;
-}
-
-.tradition-item h4 {
-    color: var(--primary-green);
-    margin-bottom: 10px;
-    font-size: 1.3rem;
-}
-
-.tradition-item p {
-    color: #666;
-    font-size: 0.9rem;
-}
-
-/* ================================================
    SPECIAL MESSAGE SECTION
    ================================================ */
 
