@@ -16,11 +16,21 @@ function updateCountdown() {
             </div>
         `;
         let celebrationStarted = false;
-        if (!celebrationStarted) {
-            celebrationStarted = true;
+        if (window.innerWidth < 768) {
+            // Reduce animation load
+            if (!celebrationStarted) {
+                celebrationStarted = true;
 
-            setInterval(createSinglePaper, 200); // smooth rain
+                setInterval(createSinglePaper, 400); // smooth rain
+            }
+        } else {
+            if (!celebrationStarted) {
+                celebrationStarted = true;
+
+                setInterval(createSinglePaper, 200); // smooth rain
+            }
         }
+        
         return;
     }
 
