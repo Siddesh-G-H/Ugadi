@@ -5,7 +5,7 @@
 // -------- 1. COUNTDOWN TIMER --------
 function updateCountdown() {
     // Ugadi 2026: March 19, 2026 at 6:00 PM
-    const ugadiDate = new Date('2026-03-19T18:00:00').getTime();
+    const ugadiDate = new Date('2026-03-19T18:30:00').getTime();
     const now = new Date().getTime();
     const distance = ugadiDate - now;
 
